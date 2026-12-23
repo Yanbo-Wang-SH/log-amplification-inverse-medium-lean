@@ -1,5 +1,7 @@
 # log-amplification-inverse-medium-lean
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25549677.svg)](https://doi.org/10.5281/zenodo.25549677)
+
 Lean 4 + Mathlib formalization accompanying the paper
 
 > **Logarithmic amplification in one-dimensional inverse medium scattering**
@@ -210,7 +212,7 @@ Chinese; theorem statements are self-explanatory.
 ## Citation
 
 If you use this code, please cite the paper (see `CITATION.cff`, or the "Cite this repository"
-button on GitHub). An archived version with a DOI is available on Zenodo.
+button on GitHub). Archived on Zenodo: DOI [10.5281/zenodo.25549677](https://doi.org/10.5281/zenodo.25549677) (all versions; v1.0.0: [10.5281/zenodo.25549678](https://doi.org/10.5281/zenodo.25549678)).
 
 ## License
 
