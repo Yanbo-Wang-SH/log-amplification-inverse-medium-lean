@@ -1,0 +1,20 @@
+{
+  "title": "log-amplification-inverse-medium-lean: Lean 4 formalization of \"Logarithmic amplification in one-dimensional inverse medium scattering\"",
+  "upload_type": "software",
+  "description": "Lean 4 + Mathlib formalization of every numbered statement of Sections 2-4 of the paper \"Logarithmic amplification in one-dimensional inverse medium scattering\" by Y. Wang and D. Liao. The README lists the Lean theorem for each statement and the differences in formulation. No sorry; only the standard axioms propext, Classical.choice, Quot.sound.",
+  "creators": [
+    {
+      "name": "Wang, Yanbo"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "Mathlib",
+    "formal verification",
+    "inverse medium problem",
+    "inverse scattering",
+    "stability estimates",
+    "logarithmic amplification"
+  ]
+}
